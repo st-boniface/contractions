@@ -2,6 +2,8 @@
 
 A local-first timing log for contractions. It is a recorder, not a medical decision system.
 
+![Contraction Timer in the browser](docs/preview.jpg)
+
 ## MVP contract
 
 - Start a contraction when it begins and stop it when it ends.
@@ -14,9 +16,10 @@ A local-first timing log for contractions. It is a recorder, not a medical decis
 
 The UI explicitly tells users to follow instructions from their own maternity team and seek care when concerned.
 
-## Local checks
+## Development
 
 ```sh
 bun install
-bun run verify
+bun run start   # Expo development server
+bun run verify  # tests, type check and web build
 ```
